@@ -1,0 +1,319 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "source_title": "Overton Park Festival Guide Map",
+    "coord_system": "EPSG:4326",
+    "canvas": {
+      "width_px": 1536,
+      "height_px": 2304,
+      "coord_system": "normalized (original, now converted)"
+    },
+    "style": {
+      "theme": "cartoon",
+      "palette": {
+        "background": "#9ACB6B",
+        "roads": "#8B5E3C",
+        "water": "#2E93B9",
+        "trees": "#2E7D32",
+        "labels": "#262626"
+      },
+      "font": {
+        "family": "RoundedFestival",
+        "size_base_px": 42,
+        "stroke_px": 3
+      }
+    },
+    "layers_order": ["roads","water","trees","icons","labels","title_banner"],
+    "notes": "Coordinates converted from normalized canvas to WGS84 (EPSG:4326) using an affine fit to the Memphis Zoo gate, Overton Park Shell, and Rainbow Lake."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-89.98844649122808,35.14907749155259],
+          [-89.98770982456143,35.14834113756042],
+          [-89.98685754385965,35.14768694829919],
+          [-89.98621561403511,35.14703275903795],
+          [-89.98557368421057,35.14637856977671],
+          [-89.98470070175441,35.14557007391328],
+          [-89.98384842105263,35.14491588465204],
+          [-89.982995,35.14418095502832]
+        ]
+      },
+      "properties": {
+        "feature_class": "road",
+        "layer": "roads",
+        "name": "Morrie Moss Ln",
+        "width_norm": 0.02,
+        "popup": "<h3>Morrie Moss Ln</h3><p>Festival guide road segment. Approximate route drawn for layout and wayfinding.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-89.99060394736844,35.14546622542307],
+          [-89.98910850877193,35.14555219202083],
+          [-89.98803359649123,35.14491588465204],
+          [-89.98727228070177,35.14409614715079]
+        ]
+      },
+      "properties": {
+        "feature_class": "road",
+        "layer": "roads",
+        "name": "Old Forest Ln",
+        "width_norm": 0.02,
+        "popup": "<h3>Old Forest Ln</h3><p>Key connector near the Old Forest. Drawn approximately to guide walking/driving flow.</p>"
+      }
+    },
+
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-89.99056789473685,35.14806324693141],
+          [-89.99098989473686,35.14761057442418],
+          [-89.99161271929825,35.14738553747646],
+          [-89.99223554385964,35.14761057442418],
+          [-89.99265754385966,35.14806324693141],
+          [-89.99223554385964,35.14851691943864],
+          [-89.99161271929825,35.14874195638636],
+          [-89.99098989473686,35.14851691943864],
+          [-89.99056789473685,35.14806324693141]
+        ]]
+      },
+      "properties": {
+        "feature_class": "water",
+        "layer": "water",
+        "name": "Rainbow Lake",
+        "shape": "ellipse_approx",
+        "popup": "<h3>Rainbow Lake</h3><p>Schematic lake outline for the festival map. Not to survey scale.</p>"
+      }
+    },
+
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99430000000001,35.15] },
+      "properties": {
+        "feature_class": "icon",
+        "layer": "icons",
+        "name": "Memphis Zoo Gate",
+        "icon_type": "zoo_gate",
+        "anchor": "center",
+        "popup": "<h3>Memphis Zoo Gate</h3><p>Nearby park entrance landmark. Use as a meeting point or navigation reference.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99140000000001,35.1482] },
+      "properties": {
+        "feature_class": "icon",
+        "layer": "icons",
+        "name": "Playground",
+        "icon_type": "slide",
+        "anchor": "center",
+        "popup": "<h3>Rainbow Lake Playground</h3><p>Family-friendly play area close to Rainbow Lake.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99653508771932,35.1479996225412] },
+      "properties": {
+        "feature_class": "icon",
+        "layer": "icons",
+        "name": "Veterans Plaza Marker",
+        "icon_type": "plaza_pin",
+        "anchor": "bottom",
+        "popup": "<h3>Veterans Plaza</h3><p>Plaza landmark within the park. Marked as a reference point for the festival.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99575964912283,35.14688917650186] },
+      "properties": {
+        "feature_class": "icon",
+        "layer": "icons",
+        "name": "Formal Gardens Marker",
+        "icon_type": "flower_pin",
+        "anchor": "bottom",
+        "popup": "<h3>Overton Park Formal Gardens</h3><p>Garden area indicated for strolling and photos. Respect plantings.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99450000000002,35.145333] },
+      "properties": {
+        "feature_class": "icon",
+        "layer": "icons",
+        "name": "Overton Park Shell",
+        "icon_type": "amphitheater",
+        "anchor": "center",
+        "popup": "<h3>Overton Park Shell</h3><p>Amphitheater and performance venue. Check the schedule for live sets.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.98963157894738,35.144924569378] },
+      "properties": {
+        "feature_class": "icon",
+        "layer": "icons",
+        "name": "Overton Bark Parking",
+        "icon_type": "parking_pin",
+        "anchor": "bottom",
+        "popup": "<h3>Overton Bark Parking</h3><p>General parking area near the dog park. Arrive early for best availability.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99330245614035,35.14947982021108] },
+      "properties": {
+        "feature_class": "icon",
+        "layer": "icons",
+        "name": "Trees Group A",
+        "icon_type": "tree_cluster",
+        "anchor": "center",
+        "popup": "<h3>Tree Cluster (A)</h3><p>Shaded grove marked for rest spots and picnic blankets.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99557456140351,35.14931438281078] },
+      "properties": {
+        "feature_class": "icon",
+        "layer": "icons",
+        "name": "Trees Group B",
+        "icon_type": "tree_cluster",
+        "anchor": "center",
+        "popup": "<h3>Tree Cluster (B)</h3><p>Additional shaded trees. Good for cooling off between activities.</p>"
+      }
+    },
+
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99534605263159,35.14990481273295] },
+      "properties": {
+        "feature_class": "label",
+        "layer": "labels",
+        "text": "Morrie Moss Ln",
+        "for": "road",
+        "align": "left",
+        "rotation_deg": 15,
+        "popup": "<h3>Label: Morrie Moss Ln</h3><p>Text label aligned with the corresponding road segment.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99373263157896,35.14962671893303] },
+      "properties": {
+        "feature_class": "label",
+        "layer": "labels",
+        "text": "Memphis Zoo",
+        "for": "Memphis Zoo Gate",
+        "align": "center",
+        "popup": "<h3>Label: Memphis Zoo</h3><p>Caption for the nearby gate landmark on the map.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99247745614035,35.14780445793278] },
+      "properties": {
+        "feature_class": "label",
+        "layer": "labels",
+        "text": "The Greensward at Overton Park",
+        "for": "greensward",
+        "align": "center",
+        "popup": "<h3>The Greensward</h3><p>Large open lawn area commonly used for gatherings and overflow activities.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99611684210529,35.14724131304122] },
+      "properties": {
+        "feature_class": "label",
+        "layer": "labels",
+        "text": "Veterans Plaza",
+        "for": "Veterans Plaza Marker",
+        "align": "left",
+        "popup": "<h3>Label: Veterans Plaza</h3><p>Title for the plaza landmark.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99188887719303,35.14778217067933] },
+      "properties": {
+        "feature_class": "label",
+        "layer": "labels",
+        "text": "Rainbow Lake Playground",
+        "for": "Playground",
+        "align": "left",
+        "popup": "<h3>Label: Rainbow Lake Playground</h3><p>Caption for the playground point of interest.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99522870175438,35.14649469052114] },
+      "properties": {
+        "feature_class": "label",
+        "layer": "labels",
+        "text": "Overton Park Formal Gardens",
+        "for": "Formal Gardens Marker",
+        "align": "left",
+        "popup": "<h3>Label: Formal Gardens</h3><p>Caption for the formal gardens marker.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99092684210529,35.14563163143473] },
+      "properties": {
+        "feature_class": "label",
+        "layer": "labels",
+        "text": "Old Forest Ln",
+        "for": "road",
+        "align": "center",
+        "rotation_deg": 10,
+        "popup": "<h3>Label: Old Forest Ln</h3><p>Text label oriented along the road geometry.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.98921324561403,35.14443191404623] },
+      "properties": {
+        "feature_class": "label",
+        "layer": "labels",
+        "text": "Overton Bark",
+        "for": "Overton Bark Parking",
+        "align": "left",
+        "popup": "<h3>Label: Overton Bark</h3><p>Caption referring to the nearby parking/dog park area.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99406807017548,35.14480349635605] },
+      "properties": {
+        "feature_class": "label",
+        "layer": "labels",
+        "text": "Overton Park Shell",
+        "for": "Overton Park Shell",
+        "align": "left",
+        "popup": "<h3>Label: Overton Park Shell</h3><p>Label for the amphitheater venue point.</p>"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-89.99101903508772,35.1462858633967] },
+      "properties": {
+        "feature_class": "label",
+        "layer": "labels",
+        "text": "Overton Park",
+        "for": "title_banner",
+        "align": "center",
+        "style_overrides": { "font_size_px": 72 },
+        "popup": "<h3>Overton Park</h3><p>Title banner label for the map.</p>"
+      }
+    }
+  ]
+}
